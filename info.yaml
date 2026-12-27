@@ -18,6 +18,15 @@ project:
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
     - "project.v"
+    - "pe_sync.v"
+    - "pe_fifo.v"
+    - "pe_pace.v"
+    - "pe_crc_parity.v"
+    - "pe_line_coder.v"
+    - "pe_shifter.v"
+    - "pe_host_spi.v"
+    - "pe_regfile_imem.v"
+    - "pe_core.v"
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
